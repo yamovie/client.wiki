@@ -11,9 +11,9 @@ Form Question Flow
 2. What’s your age range? => Ratings
 * 12 and under
 * 13-18
-* 19-25
-* 26-39
-* 40-54
+* 19-29
+* 30-40
+* 41-54
 * 55+
 
 3.  Do you want to watch a classic or modern movie? => Release year
