@@ -61,7 +61,7 @@ Form Question Flow
 * I use neither
 
 11A. Which of the following sentence best describes you?
-* “I will not watch anything with a ‘rotten’ score (below 59%) on Rotten Tomatoes”
+* “I will not watch anything with a ‘rotten’ score (below 60%) on Rotten Tomatoes”
 * “I will not watch anything below a 6 on IMDB”
 * “I do not base my decisions solely on online ratings”
 
