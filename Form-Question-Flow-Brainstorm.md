@@ -38,11 +38,11 @@ Form Question Flow
 * Yes
 * No
 
-8. Which of these adjectives best describe the movie you’re looking for?
+~~8. Which of these adjectives best describe the movie you’re looking for?
 * Lighthearted
 * Intense
 * Thought-provoking
-* Humourous
+* Humourous~~
 
 *9. How much time do you have for your movie tonight? => Runtime
 * Not much (1hr - 1hr 30min)
