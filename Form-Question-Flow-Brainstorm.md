@@ -24,11 +24,11 @@ Form Question Flow
 * Yes
 * No
 
-5. What gender do you identify as?
-* Male
-* Female
-* Other
-* I prefer not to say
+~~5. What gender do you identify as?~~
+* ~~Male~~
+* ~~Female~~
+* ~~Other~~
+* ~~I prefer not to say~~
 
 6. Do you like foreign films?
 * Yes
