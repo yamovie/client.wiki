@@ -44,10 +44,10 @@ Form Question Flow
 * ~~Thought-provoking~~
 * ~~Humourous~~
 
-*9. How much time do you have for your movie tonight? => Runtime
-* Not much (1hr - 1hr 30min)
-* A decent amount (1hr 30min - 2hr)
-* Plenty (2hr +)
+~~9. How much time do you have for your movie tonight? => Runtime~~
+* ~~Not much (1hr - 1hr 30min)~~
+* ~~A decent amount (1hr 30min - 2hr)~~
+* ~~Plenty (2hr +)~~
 
 10. What movie streaming services do you have access to? (checkbox) => Streaming
 * Netflix
